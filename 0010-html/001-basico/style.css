@@ -8,8 +8,26 @@
 body {
     font-family: Inter, sans-serif;
     font-size: 40px;
+
+    background-image: url("https://www.reddit.com/r/wallpapers/comments/1zfar6/slenderman_wallpaper_by_uzarsen/");
+
 }
 
+p {
+    color: green;
+    text-align: center;
+    margin: 10px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+button {
+    color: white;
+    background-color: blue;
+    text-align: center;
+    margin: 10px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
 h1 {
     color: red;
     text-align: center;
