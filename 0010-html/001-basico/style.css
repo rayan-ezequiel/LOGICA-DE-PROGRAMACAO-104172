@@ -6,12 +6,15 @@
 }
 
 body {
-    font-family: 'Gigi', cursive;
+    font-family: Inter, sans-serif;
     font-size: 40px;
 }
 
 h1 {
-    color: green;
+    color: red;
     text-align: center;
+    margin: 10px;
+    margin-bottom: 30px;
     margin-top: 20px;
+
 }
