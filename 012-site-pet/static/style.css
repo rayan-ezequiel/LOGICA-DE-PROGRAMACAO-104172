@@ -42,13 +42,11 @@ nav {
 }
 
 body {
+    background-image: url("../static/img/bg-index.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 
-.body-index {
-    background-image: url('...static/img/bg-index.jpg');
 
-}
