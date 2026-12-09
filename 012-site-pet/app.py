@@ -20,9 +20,14 @@ def sobre():
     return render_template('sobre.html')
 
 # CARREGA A PÁGINA servico.html.
-@app.route('/servico')
-def sobre():
-    return render_template('servico.html')
+@app.route('/servicos')
+def servico():
+    return render_template('servicos.html')
+
+# CARREGA A PÁGINA produto.html.
+@app.route('/produto')
+def produto():
+    return render_template('produto.html')
 
 if __name__=='__main__':
     app.run(debug=True)
